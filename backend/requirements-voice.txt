@@ -1,0 +1,8 @@
+# Optional local voice dependencies. Kokoro uses the CPU ONNX runtime by default.
+# For this Windows RTX setup, install onnxruntime-gpu==1.20.2 separately with
+# --no-deps after these packages; this avoids installing both ORT runtimes over
+# the same `onnxruntime` Python module.
+-r requirements.txt
+numpy>=2.0.2,<3
+kokoro-onnx>=0.6.1,<1
+faster-whisper>=1.1,<2
